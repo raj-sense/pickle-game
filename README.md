@@ -2,7 +2,7 @@
 
 A 3D pickleball game for the browser. World tour career, drills, quick matches, two players on one keyboard, and online play for up to four people with voice chat.
 
-Play: https://raj-sense.github.io/pickle-game/ (latest) or https://play-pickle-game.netlify.app
+Play: https://raj-sense.github.io/pickle-game/
 
 ## Run it locally
 Serve this folder with any static server, for example `python3 -m http.server`, and open it. There is no build step.
